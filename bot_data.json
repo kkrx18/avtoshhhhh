@@ -1,0 +1,11 @@
+{
+  "products": {},
+  "promo_codes": {
+    "AVTOSHOPKHV": {
+      "description": "30% скидки на любой товар если вы уже что-то покупали в AVTO SHOP KHV"
+    }
+  },
+  "raffles": {},
+  "next_product_id": 3,
+  "next_raffle_id": 1
+}
